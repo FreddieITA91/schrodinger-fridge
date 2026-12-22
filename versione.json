@@ -1,11 +1,10 @@
 {
-  "codice": 5,
-  "nome": "3.1",
-  "file": "SchrodingerFridge-3.1.apk",
-  "sha256": "13d3cb2fb80edb31a7b16e5c7520ec1319c2725dd189c61f4523e07fa7c290c3",
+  "codice": 6,
+  "nome": "3.2",
+  "file": "SchrodingerFridge-3.2.apk",
+  "sha256": "2036bd2be82dd566be4f75ddb8853e1396169db5753d16c987114e7af2eea4b0",
   "byte": 31962418,
   "novita": [
-    "Gli aggiornamenti arrivano direttamente nell'app, con una notifica",
-    "Nuovo aspetto: il frigo-gatto pieno e vuoto"
+    "Versione di prova: serve a collaudare gli aggiornamenti dall'app, il resto non cambia"
   ]
 }
