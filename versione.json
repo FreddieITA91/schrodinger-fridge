@@ -1,13 +1,10 @@
 {
-  "codice": 8,
-  "nome": "3.4",
-  "file": "SchrodingerFridge-3.4.apk",
-  "sha256": "37baf0264fbf43d064a467f39243322e2d5865024d33e57d4c0ef20accd98b4c",
-  "byte": 32027954,
+  "codice": 9,
+  "nome": "3.5",
+  "file": "SchrodingerFridge-3.5.apk",
+  "sha256": "95b6f8ccca8d2bd1096114af8f0747dcf47a5972ef3ece2cfc52a2248cb643f5",
+  "byte": 32044334,
   "novita": [
-    "In casa scorri un articolo verso sinistra per consumarne uno, con Annulla",
-    "Dividi le confezioni: 3x33cl diventa 3 pezzi",
-    "Il gatto tiene la lista della spesa e la depenna con te",
-    "Più ricette, anche quando ti manca qualcosa"
+    "Tutorial animato alla prima apertura: si può saltare e rivedere dalle impostazioni"
   ]
 }
