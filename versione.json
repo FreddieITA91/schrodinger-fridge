@@ -1,13 +1,13 @@
 {
-  "codice": 7,
-  "nome": "3.3",
-  "file": "SchrodingerFridge-3.3.apk",
-  "sha256": "03c305c8a5893e41cd608787b8afe5f4c83c359322be1ccf601847cc47285a38",
-  "byte": 31995186,
+  "codice": 8,
+  "nome": "3.4",
+  "file": "SchrodingerFridge-3.4.apk",
+  "sha256": "37baf0264fbf43d064a467f39243322e2d5865024d33e57d4c0ef20accd98b4c",
+  "byte": 32027954,
   "novita": [
-    "La lista si depenna con un tocco, e \"Fine spesa\" toglie le voci prese",
-    "Scontrino letto molto meglio: lo controlli e metti tutto in casa, senza doppioni",
-    "In casa puoi ordinare per nome, quantità o scadenza",
-    "Dalle impostazioni puoi cambiare nome alla casa"
+    "In casa scorri un articolo verso sinistra per consumarne uno, con Annulla",
+    "Dividi le confezioni: 3x33cl diventa 3 pezzi",
+    "Il gatto tiene la lista della spesa e la depenna con te",
+    "Più ricette, anche quando ti manca qualcosa"
   ]
 }
