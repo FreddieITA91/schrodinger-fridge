@@ -1,11 +1,10 @@
 {
-  "codice": 11,
-  "nome": "3.7",
-  "file": "SchrodingerFridge-3.7.apk",
-  "sha256": "d318fc3fef039e12bfbdb2efb8f384bc709a9fcc77a763c94f66b8f19b39b62b",
+  "codice": 12,
+  "nome": "3.8",
+  "file": "SchrodingerFridge-3.8.apk",
+  "sha256": "d4a3dbe241fd5c18d4cc7848e0287924888833472004441500a4c164f1e54050",
   "byte": 32110954,
   "novita": [
-    "In casa: aggiungi un prodotto a mano o fotografa lo scontrino",
-    "\"Controlla adesso\" manda sempre una notifica e ti avvisa se Android le blocca"
+    "Le scadenze ora compaiono come banner sullo schermo, con vibrazione"
   ]
 }
