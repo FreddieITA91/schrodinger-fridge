@@ -1,13 +1,11 @@
 {
-  "codice": 10,
-  "nome": "3.6",
-  "file": "SchrodingerFridge-3.6.apk",
-  "sha256": "07befab206a5b485001d7ba21ffbc5e3213d43b24ce9b55e39fc89f016b7c00d",
-  "byte": 32094574,
+  "codice": 11,
+  "nome": "3.7",
+  "file": "SchrodingerFridge-3.7.apk",
+  "sha256": "d318fc3fef039e12bfbdb2efb8f384bc709a9fcc77a763c94f66b8f19b39b62b",
+  "byte": 32110954,
   "novita": [
-    "Suggerimenti mentre scrivi, a partire da quello che comprate di solito",
-    "Leggi la scadenza sulla confezione con la fotocamera",
-    "Pulsanti nelle notifiche e \"L'ho cucinato\" nelle ricette",
-    "Riepilogo del mese: spesa e sprechi"
+    "In casa: aggiungi un prodotto a mano o fotografa lo scontrino",
+    "\"Controlla adesso\" manda sempre una notifica e ti avvisa se Android le blocca"
   ]
 }
