@@ -1,12 +1,12 @@
 {
-  "codice": 18,
-  "nome": "natalizia 🎄",
-  "file": "SchrodingerFridge-4.4.apk",
-  "sha256": "1fd0981d627636ab4810df0917b01bb92d00c212997a57428da4b35fe4898f3f",
-  "byte": 32160150,
+  "codice": 19,
+  "nome": "di Capodanno 🎆",
+  "file": "SchrodingerFridge-4.5.apk",
+  "sha256": "e7a5cc5ac4c24959631c0cab9915afa8d7ec470f1f1df2fa1f58e8f937a083df",
+  "byte": 32160142,
   "novita": [
-    "Buon Natale, Lela!",
-    "Neve all'apertura, cappello per il gatto e colori di festa",
-    "Gli avvisi di aggiornamento arrivano molto prima, e si possono spegnere nelle impostazioni"
+    "Fuochi e cappellino dal 28 dicembre, e la neve non smette più",
+    "Pasta e fagioli è un piatto pronto, non più pasta",
+    "Idee per i pasti che usano più articoli di casa, con le ricette svuotafrigo"
   ]
 }
