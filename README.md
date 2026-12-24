@@ -2,7 +2,7 @@
 
 Lista della spesa, carrello e scorte di casa in comune, in tempo reale. Per Android 8 o successivo.
 
-## [⬇ Scarica la versione 3.8](https://github.com/FreddieITA91/schrodinger-fridge/raw/main/SchrodingerFridge-3.8.apk)
+## [⬇ Scarica la versione 3.9](https://github.com/FreddieITA91/schrodinger-fridge/raw/main/SchrodingerFridge-3.9.apk)
 
 1. Tocca il collegamento dal telefono e apri il file scaricato.
 2. Se Android lo chiede, consenti l'installazione da questa origine.
@@ -10,6 +10,8 @@ Lista della spesa, carrello e scorte di casa in comune, in tempo reale. Per Andr
 
 Dalla versione 3.1 in poi gli aggiornamenti vengono segnalati e installati direttamente dall'app.
 
-### Novità della 3.8
+### Novità della 3.9
 
-- Le scadenze ora compaiono come banner sullo schermo, con vibrazione
+- Foto prodotto: riconosce la confezione e prepara la scheda, da mettere in casa e/o in lista
+- Nuovo ambiente: Bagno
+- Aggiornate tutti i telefoni di casa

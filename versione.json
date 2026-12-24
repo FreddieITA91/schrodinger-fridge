@@ -1,10 +1,12 @@
 {
-  "codice": 12,
-  "nome": "3.8",
-  "file": "SchrodingerFridge-3.8.apk",
-  "sha256": "d4a3dbe241fd5c18d4cc7848e0287924888833472004441500a4c164f1e54050",
-  "byte": 32110954,
+  "codice": 13,
+  "nome": "3.9",
+  "file": "SchrodingerFridge-3.9.apk",
+  "sha256": "2f8cdf1c70703ce325912d86ed775fd56b9be984563462edd7c94c31dd3472db",
+  "byte": 32110958,
   "novita": [
-    "Le scadenze ora compaiono come banner sullo schermo, con vibrazione"
+    "Foto prodotto: riconosce la confezione e prepara la scheda, da mettere in casa e/o in lista",
+    "Nuovo ambiente: Bagno",
+    "Aggiornate tutti i telefoni di casa"
   ]
 }
