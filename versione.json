@@ -1,12 +1,12 @@
 {
-  "codice": 17,
+  "codice": 18,
   "nome": "natalizia 🎄",
-  "file": "SchrodingerFridge-4.3.apk",
-  "sha256": "8b7f764769e4b7638425283d877cb66f3715b92da83dd599a031b286d1553e9c",
-  "byte": 32160142,
+  "file": "SchrodingerFridge-4.4.apk",
+  "sha256": "1fd0981d627636ab4810df0917b01bb92d00c212997a57428da4b35fe4898f3f",
+  "byte": 32160150,
   "novita": [
     "Buon Natale, Lela!",
     "Neve all'apertura, cappello per il gatto e colori di festa",
-    "Dopo l'Epifania torna tutto come prima, da solo"
+    "Gli avvisi di aggiornamento arrivano molto prima, e si possono spegnere nelle impostazioni"
   ]
 }
