@@ -1,10 +1,12 @@
 {
-  "codice": 16,
-  "nome": "4.2",
-  "file": "SchrodingerFridge-4.2.apk",
-  "sha256": "51caeb8d493d997ee34b27b5e37c83bf967b9e1405ab9d12a34fd51aa6b82dbb",
-  "byte": 32143766,
+  "codice": 17,
+  "nome": "natalizia 🎄",
+  "file": "SchrodingerFridge-4.3.apk",
+  "sha256": "8b7f764769e4b7638425283d877cb66f3715b92da83dd599a031b286d1553e9c",
+  "byte": 32160142,
   "novita": [
-    "Gli aggiornamenti ora si vedono anche sul blocco schermo"
+    "Buon Natale, Lela!",
+    "Neve all'apertura, cappello per il gatto e colori di festa",
+    "Dopo l'Epifania torna tutto come prima, da solo"
   ]
 }
