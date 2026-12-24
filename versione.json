@@ -1,13 +1,11 @@
 {
-  "codice": 14,
-  "nome": "4.0",
-  "file": "SchrodingerFridge-4.0.apk",
-  "sha256": "f9a2bf8f719dd683f89ccb681a0142f829312142361484c0281949fd86513c5d",
+  "codice": 15,
+  "nome": "4.1",
+  "file": "SchrodingerFridge-4.1.apk",
+  "sha256": "a1bb7ba93eb33ef4115b7521e5e39708a903c01431a3b0509f634ef9a0e17ab5",
   "byte": 32143766,
   "novita": [
-    "Sezioni di casa: aggiungine di nuove e cambia i nomi",
-    "In lista va il nome generale, quello intero resta a un tocco",
-    "Foto prodotto ricorda i nomi che correggi",
-    "Aggiornate tutti i telefoni di casa"
+    "Quando rimetti un prodotto in lista va il nome generale",
+    "Invito più semplice: si può incollare tutto il messaggio al posto del codice"
   ]
 }
