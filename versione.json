@@ -1,12 +1,13 @@
 {
-  "codice": 20,
-  "nome": "4.6",
-  "file": "SchrodingerFridge-4.6.apk",
-  "sha256": "f2624bd3506768700a0002cb7c55a7be802919de1f92a123ba77dfa6d8902a4d",
-  "byte": 32176530,
+  "codice": 21,
+  "nome": "4.7",
+  "file": "SchrodingerFridge-4.7.apk",
+  "sha256": "c76e33900ff4f6f8c681d9b00e88ca7656d9ac3d742ff9519bf94b6b3fd33029",
+  "byte": 32192918,
   "novita": [
-    "Il carrello è un pulsante tondo in Lista e In casa, con il numero di articoli",
-    "Nel carrello puoi aggiungere i prodotti anche con una foto",
-    "Nuovo disegno: il gatto nel carrello"
+    "Foto, scontrino e aggiunta a mano sempre in alto, in ogni sezione",
+    "Ricerca e filtri restano fermi mentre scorri le liste",
+    "Carrello: scegli con un tocco tutto quello che va in frigo o in dispensa",
+    "Il carrello e il frigo si riempiono con la spesa, e il frigo ti dice cosa manca"
   ]
 }
