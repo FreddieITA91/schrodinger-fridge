@@ -1,13 +1,14 @@
 {
-  "codice": 21,
-  "nome": "4.7",
-  "file": "SchrodingerFridge-4.7.apk",
-  "sha256": "c76e33900ff4f6f8c681d9b00e88ca7656d9ac3d742ff9519bf94b6b3fd33029",
-  "byte": 32192918,
+  "codice": 22,
+  "nome": "4.8",
+  "file": "SchrodingerFridge-4.8.apk",
+  "sha256": "e4330ea41bffd1385f6c5db9bfa4fedbe675a6d45a1eed51bcaaa4267d410e74",
+  "byte": 32312958,
   "novita": [
-    "Foto, scontrino e aggiunta a mano sempre in alto, in ogni sezione",
-    "Ricerca e filtri restano fermi mentre scorri le liste",
-    "Carrello: scegli con un tocco tutto quello che va in frigo o in dispensa",
-    "Il carrello e il frigo si riempiono con la spesa, e il frigo ti dice cosa manca"
+    "Annulla: se metti in casa o togli qualcosa per sbaglio, torni indietro con un tocco",
+    "Scrivi più cose insieme: latte, pane, 6 uova",
+    "Riconosce molti più prodotti e non confonde più quelli simili",
+    "Puoi correggere la data di un prodotto scaduto",
+    "Gli avvisi delle prossime versioni arrivano subito"
   ]
 }
