@@ -1,14 +1,11 @@
 {
-  "codice": 22,
-  "nome": "4.8",
-  "file": "SchrodingerFridge-4.8.apk",
-  "sha256": "e4330ea41bffd1385f6c5db9bfa4fedbe675a6d45a1eed51bcaaa4267d410e74",
-  "byte": 32312958,
+  "codice": 23,
+  "nome": "4.9",
+  "file": "SchrodingerFridge-4.9.apk",
+  "sha256": "cb6553678e33449e619da5b0ed897ab0a286d1abbc447c2b5dcca72a824e09c4",
+  "byte": 32348470,
   "novita": [
-    "Annulla: se metti in casa o togli qualcosa per sbaglio, torni indietro con un tocco",
-    "Scrivi più cose insieme: latte, pane, 6 uova",
-    "Riconosce molti più prodotti e non confonde più quelli simili",
-    "Puoi correggere la data di un prodotto scaduto",
-    "Gli avvisi delle prossime versioni arrivano subito"
+    "Lista della spesa sul blocco schermo: attivala dalla Lista, aprila con un doppio tocco sulla notifica e spunta senza sbloccare",
+    "Sparisce da sola quando hai preso tutto e premi Fine spesa"
   ]
 }
