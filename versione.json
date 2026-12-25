@@ -1,12 +1,12 @@
 {
-  "codice": 19,
-  "nome": "di Capodanno 🎆",
-  "file": "SchrodingerFridge-4.5.apk",
-  "sha256": "e7a5cc5ac4c24959631c0cab9915afa8d7ec470f1f1df2fa1f58e8f937a083df",
-  "byte": 32160142,
+  "codice": 20,
+  "nome": "4.6",
+  "file": "SchrodingerFridge-4.6.apk",
+  "sha256": "f2624bd3506768700a0002cb7c55a7be802919de1f92a123ba77dfa6d8902a4d",
+  "byte": 32176530,
   "novita": [
-    "Fuochi e cappellino dal 28 dicembre, e la neve non smette più",
-    "Pasta e fagioli è un piatto pronto, non più pasta",
-    "Idee per i pasti che usano più articoli di casa, con le ricette svuotafrigo"
+    "Il carrello è un pulsante tondo in Lista e In casa, con il numero di articoli",
+    "Nel carrello puoi aggiungere i prodotti anche con una foto",
+    "Nuovo disegno: il gatto nel carrello"
   ]
 }
